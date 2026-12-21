@@ -1,7 +1,7 @@
 github.com/BurntSushi/toml v1.6.0 h1:dRaEfpa2VI55EwlIW72hMRHdWouJeRF7TPYhI+AUQjk=
 github.com/BurntSushi/toml v1.6.0/go.mod h1:ukJfTF/6rtPPRCnwkur4qwRxa8vTRFBF0uk2lLoLwho=
-github.com/git-pkgs/archives v0.12.0 h1:2ILELpoP7vvgLg5ybHCjmtlXeMIlJzUVFOlk3GgnrCE=
-github.com/git-pkgs/archives v0.12.0/go.mod h1:QtaanLY+koqT1yhj/3rK1WkvZ+ngkEmtvaPBxutIulc=
+github.com/git-pkgs/archives v0.13.0 h1:Rhg8d3pOVhm5cJRTS1DQ/FH8nlBBVsoBG7q/LmOp5GM=
+github.com/git-pkgs/archives v0.13.0/go.mod h1:QtaanLY+koqT1yhj/3rK1WkvZ+ngkEmtvaPBxutIulc=
 github.com/git-pkgs/magic v0.6.0 h1:fINPe67FEIaFRVlZzhOIDClMkm+gftBroBENa8bHSxQ=
 github.com/git-pkgs/magic v0.6.0/go.mod h1:SXOqcsNmbmpZjJZHEEWnwxprbsFvpwWgTAZrgXp4Jm4=
 github.com/git-pkgs/purl v0.3.0 h1:kmYui/Dwxn9NDbXRQI6pAFF8wri+DlpbrbfliDJ0SNA=
